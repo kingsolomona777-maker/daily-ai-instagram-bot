@@ -1,23 +1,23 @@
 {
-  "idea": "How to prevent bad smells from drains",
-  "title": "Understanding Drain Odors: The Trap Seal",
-  "description": "An educational lesson explaining trap seal evaporation and how standing water in a P-trap prevents foul sewer gas from entering living spaces.",
-  "image_prompt": "A vertical 9:16 educational technical cutaway diagram of a clean white PVC P-trap assembly connected beneath a sink drain tailpiece. The image shows a detailed cross-section of the curved pipe geometry. Inside the U-bend dip of the trap, clear resting water forms a complete liquid seal barrier filling the bend completely. The pipe above the trap is open to room air, while the downstream branch pipe connects horizontally toward a wall waste line. Photorealistic lighting, crisp details on smooth white PVC plastic and threaded locknuts, clean minimalist background, centered vertical composition. Generous empty visual space at the top and bottom for text placement. Strictly no text, no visual labels, no arrows, no watermarks, no brand logos.",
-  "visual_story": "The visual uses a clear cutaway cross-section of a P-trap underneath a sink to highlight the standing water resting in the U-bend dip. Viewers will immediately see that this small pool of water acts as an airtight physical barrier between the living space above and the wastewater piping downstream. The visual clearly illustrates that without this liquid barrier, open air space would allow drain gases to travel directly into the room.",
+  "idea": "Common plumbing mistakes homeowners make",
+  "title": "Correct PTFE Tape Wrapping Direction",
+  "description": "Thread seal tape (PTFE) helps lubricate and seal tapered pipe threads, but wrap direction is critical. When facing the open end of a male pipe thread, wrap the tape clockwise—the same direction the mating fitting rotates to tighten. If wrapped counter-clockwise, the tightening female fitting catches the exposed lip of the tape, peeling it backward and unraveling it out of the thread channels. This causes the tape to bunch up outside the joint, leaving the inner threads unsealed and vulnerable to leaks. Apply 2 to 3 smooth, snug wraps without overlapping the very tip of the pipe. Does your thread tape ever bunch up during assembly?",
+  "image_prompt": "A crisp, photorealistic macro photograph in vertical 9:16 aspect ratio showing a clean brass male threaded pipe nipple held steady over a clean wooden work surface. A professional plumber's hands are applying thin white PTFE thread seal tape around the male threads. The camera angle looks directly towards the pipe end at a slight 45-degree isometric angle, clearly displaying the clockwise wrapping technique along the thread grooves. Soft directional workbench illumination highlights the texture of the brass threads and the smooth layer of tape. Clear visual headroom is preserved at the top third and bottom third of the vertical frame. No text, no captions, no icons, no labels, no logos, no watermarks, no fake brand names.",
+  "visual_story": "The image highlights the exact motion required to wrap PTFE tape onto male pipe threads correctly. Viewers can see the open end of the brass pipe and observe the tape laying flat along the thread grooves in a clockwise orientation. This visual demonstrates how proper alignment ensures the female fitting glides smoothly over the tape during tightening rather than bunching it up.",
   "on_image_text": {
-    "hook": "Why Unused Drains Start to Smell",
-    "explanation": "Water trapped in the P-trap creates a liquid seal that blocks sewer gas from rising into your room.",
-    "callout": "Dry P-Trap (Trap Seal Evaporation)",
-    "takeaway": "Pour water down rarely used drains to instantly restore the trap seal."
+    "hook": "Why Thread Tape Still Leaks",
+    "explanation": "Wrapping tape counter-clockwise causes the tightening fitting to catch the tape edge and unravel it.",
+    "callout": "Clockwise Wrap Direction",
+    "takeaway": "Wrap tape clockwise facing the pipe end so tightening threads smooth the tape down."
   },
   "hashtags": [
     "#plumbingeducation",
     "#plumbingtips",
-    "#ptrap",
-    "#drainage",
-    "#homeowneradvice",
-    "#plumbingsystem",
-    "#apprenticeplumber"
+    "#diyplumbing",
+    "#plumbingskills",
+    "#apprenticeplumber",
+    "#homeowner advice",
+    "#pipefitting"
   ],
   "reel_enabled": false,
   "reel_file": null
