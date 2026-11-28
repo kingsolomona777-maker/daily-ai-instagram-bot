@@ -1,23 +1,23 @@
 {
-  "idea": "How to save water at home",
-  "title": "Silent Toilet Tank Leaks (Flush Valve Seal Failure)",
-  "description": "A running toilet is one of the most common sources of silent residential water waste. In many homes, the primary culprit is a degraded flush valve flapper or fill valve misadjustment. Over time, chloramines and mineral deposits cause flexible rubber flapper seals to warp, harden, or blister, preventing a complete seal against the valve seat. Water then trickles continuously from the tank into the bowl without making a loud sound. Placing a few drops of food coloring into the tank water without flushing will reveal this leak if color seeps into the bowl after 15 minutes. Replacing a worn flapper is a cost-effective fix that prevents significant daily water loss.",
-  "image_prompt": "A detailed educational technical cross-section view of a ceramic toilet tank interior, vertical 9:16 aspect ratio composition. The visual cutaway centers on the lower flush valve mechanism, showing a clear side profile of a degraded black rubber flapper seal resting unevenly on a smooth plastic valve seat. Thin, realistic water streams trickle past the faulty seal edge down into the flush port channel leading to the bowl. Interior tank components like the fill valve tower and overflow pipe are accurately proportioned in the background. Photorealistic materials, subtle porcelain sheen, natural studio lighting, clean gray tiled wall backdrop. Composition leaves clear open vertical visual space at top and bottom for text overlay. No text, no labels, no arrows, no watermarks, no logos, no fake branding.",
-  "visual_story": "The visual uses a clear sectional view of a toilet tank to expose the internal mechanics of a flush valve leak. Viewers can immediately see the physical interaction between the rubber flapper seal and the flush valve seat. By illustrating water bypassing a warped seal edge, the image visually demonstrates why a toilet continues to leak silently into the bowl even when the flush handle is not engaged.",
+  "idea": "How to prevent bad smells from drains",
+  "title": "Understanding Drain Odors: The Trap Seal",
+  "description": "An educational lesson explaining trap seal evaporation and how standing water in a P-trap prevents foul sewer gas from entering living spaces.",
+  "image_prompt": "A vertical 9:16 educational technical cutaway diagram of a clean white PVC P-trap assembly connected beneath a sink drain tailpiece. The image shows a detailed cross-section of the curved pipe geometry. Inside the U-bend dip of the trap, clear resting water forms a complete liquid seal barrier filling the bend completely. The pipe above the trap is open to room air, while the downstream branch pipe connects horizontally toward a wall waste line. Photorealistic lighting, crisp details on smooth white PVC plastic and threaded locknuts, clean minimalist background, centered vertical composition. Generous empty visual space at the top and bottom for text placement. Strictly no text, no visual labels, no arrows, no watermarks, no brand logos.",
+  "visual_story": "The visual uses a clear cutaway cross-section of a P-trap underneath a sink to highlight the standing water resting in the U-bend dip. Viewers will immediately see that this small pool of water acts as an airtight physical barrier between the living space above and the wastewater piping downstream. The visual clearly illustrates that without this liquid barrier, open air space would allow drain gases to travel directly into the room.",
   "on_image_text": {
-    "hook": "A Silent Tank Leak Can Waste Hundreds of Liters Daily",
-    "explanation": "Worn flapper seals fail to seat flat against the flush valve, causing continuous water flow into the bowl.",
-    "callout": "Warped Rubber Flapper Seal",
-    "takeaway": "Test tank seals with food dye before replacing complete valve assemblies."
+    "hook": "Why Unused Drains Start to Smell",
+    "explanation": "Water trapped in the P-trap creates a liquid seal that blocks sewer gas from rising into your room.",
+    "callout": "Dry P-Trap (Trap Seal Evaporation)",
+    "takeaway": "Pour water down rarely used drains to instantly restore the trap seal."
   },
   "hashtags": [
-    "#PlumbingEducation",
-    "#WaterConservation",
-    "#PlumbingTips",
-    "#ToiletRepair",
-    "#PlumbingMaintenance",
-    "#ApprenticePlumber",
-    "#HomePlumbing"
+    "#plumbingeducation",
+    "#plumbingtips",
+    "#ptrap",
+    "#drainage",
+    "#homeowneradvice",
+    "#plumbingsystem",
+    "#apprenticeplumber"
   ],
   "reel_enabled": false,
   "reel_file": null
