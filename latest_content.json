@@ -1,22 +1,23 @@
 {
-  "idea": "How to prevent blocked drains",
-  "title": "Preventing Drain Blockages: Fats, Oils, and Grease",
-  "description": "Liquid fats, oils, and grease (FOG) may pass down the sink easily when combined with hot tap water, but this creates a hidden issue. As wastewater travels through unheated drainage pipes, it quickly cools to room temperature. The liquid fat solidifies along the interior walls of the PVC or cast iron pipe, slowly trapping organic waste and restricting wastewater velocity. Hot water simply delays solidification, pushing the blockage deeper into the main branch line. Always scrape grease into a waste container rather than rinsing it away. How do you handle kitchen grease disposal on your job sites or at home?",
-  "image_prompt": "A clean, detailed educational 3D visual cutaway illustration of a horizontal white 1.5-inch schedule 40 PVC kitchen drainage pipe, presented in a vertical 9:16 composition. The section cutaway clearly reveals the interior of the pipe, showing a thick layer of solidified, yellowish-white grease coating the inner walls, restricting the flow diameter. A thin stream of grey kitchen wastewater passes through the remaining narrow center channel. Realistic plumbing materials, believable wall thickness, clean neutral studio backlighting, focused on the cross-section in the center third of the frame. Ample uncluttered background space at top and bottom for text overlays. No text, no visual labels, no arrows, no logos, no watermarks, no product branding.",
-  "visual_story": "The visual uses a clear cross-sectional cutaway of a PVC drain line to reveal what happens inside unseen pipework. Viewers immediately see how liquid fat turns into a solid restriction on the pipe wall, proving visually why hot water does not prevent grease accumulation further down the line.",
+  "idea": "How to detect a leaking toilet",
+  "title": "How to Detect a Silent Toilet Leak Using the Dye Test",
+  "description": "Learn how to identify hidden toilet tank flapper leaks using simple food coloring to prevent water waste and high utility bills.",
+  "image_prompt": "A professional 9:16 vertical photography-style cutaway visual of a clean white ceramic toilet tank and upper bowl. The tank lid is removed, showing clean water inside the tank with a few drops of vivid blue food dye dispersing into the water. In a detailed cross-sectional view of the flush valve mechanism, small streams of blue-dyed water are shown seeping past a slightly worn black rubber flapper seal, trickling down the rim jet path into the clear water of the toilet bowl below. Standard interior tank components are visible, including a fill valve, overflow tube, and lift chain, rendered with photorealistic materials and realistic plumbing geometry. Clean neutral studio lighting, focused on the flapper valve connection at the center. No text, no annotations, no arrows, no logos, no watermarks.",
+  "visual_story": "The visual focuses on the connection between the toilet tank flush valve and the bowl. It highlights how liquid dye placed in the tank reveals water slowly creeping past a degraded rubber flapper. By visualizing this hidden path, viewers understand how water escapes silently into the drainage system without triggering a loud refill cycle.",
   "on_image_text": {
-    "hook": "Why Hot Water Doesn't Prevent Grease Clogs",
-    "explanation": "Liquid fats cool inside unheated drain lines, solidifying against pipe walls and reducing flow capacity.",
-    "callout": "Grease Layer Accumulation",
-    "takeaway": "Scrape fats into waste bins—never flush liquid grease down the drain."
+    "hook": "Is Your Toilet Leaking Silently?",
+    "explanation": "A worn flapper seal allows tank water to continuously seep into the bowl without making a sound.",
+    "callout": "Flapper Seal Leak",
+    "takeaway": "Add food dye to the tank water. If color appears in the bowl within 15 minutes without flushing, replace the flapper."
   },
   "hashtags": [
     "#PlumbingEducation",
-    "#DrainCleaning",
+    "#LeakDetection",
+    "#ToiletRepair",
     "#PlumbingTips",
-    "#ApprenticePlumber",
-    "#DrainageSystem",
-    "#PlumbingLife"
+    "#HomeMaintenance",
+    "#PlumbingApprentice",
+    "#WaterConservation"
   ],
   "reel_enabled": false,
   "reel_file": null
