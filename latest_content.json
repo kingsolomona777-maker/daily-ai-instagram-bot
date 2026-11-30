@@ -1,23 +1,23 @@
 {
-  "idea": "How to detect a leaking toilet",
-  "title": "How to Detect a Silent Toilet Leak Using the Dye Test",
-  "description": "Learn how to identify hidden toilet tank flapper leaks using simple food coloring to prevent water waste and high utility bills.",
-  "image_prompt": "A professional 9:16 vertical photography-style cutaway visual of a clean white ceramic toilet tank and upper bowl. The tank lid is removed, showing clean water inside the tank with a few drops of vivid blue food dye dispersing into the water. In a detailed cross-sectional view of the flush valve mechanism, small streams of blue-dyed water are shown seeping past a slightly worn black rubber flapper seal, trickling down the rim jet path into the clear water of the toilet bowl below. Standard interior tank components are visible, including a fill valve, overflow tube, and lift chain, rendered with photorealistic materials and realistic plumbing geometry. Clean neutral studio lighting, focused on the flapper valve connection at the center. No text, no annotations, no arrows, no logos, no watermarks.",
-  "visual_story": "The visual focuses on the connection between the toilet tank flush valve and the bowl. It highlights how liquid dye placed in the tank reveals water slowly creeping past a degraded rubber flapper. By visualizing this hidden path, viewers understand how water escapes silently into the drainage system without triggering a loud refill cycle.",
+  "idea": "How to save water at home",
+  "title": "Silent Toilet Flapper Leaks: How to Stop Unseen Water Waste",
+  "description": "A continuous trickle from your toilet tank into the bowl can waste hundreds of liters of treated water daily without spilling a single drop on the floor. The primary culprit is usually a degraded or warped rubber flapper seal on the flush valve seat. Over time, water supply chemicals and aging cause the rubber to harden, blister, or warp, creating micro-gaps. Testing is simple: place a few drops of dye into the tank water. If colored water enters the bowl within 15 minutes without flushing, the seal is leaking. Replacing a worn flapper is a quick, low-cost fix that instantly saves water.",
+  "image_prompt": "Educational technical illustration, clean cross-section side view of a white porcelain toilet tank interior, vertical 9:16 aspect ratio. Centered inside the tank is a flush valve assembly with a red flexible rubber flapper valve resting on a black valve seat. The rubber edge of the flapper is visibly warped, showing a realistic slow flow of clear water seeping underneath the seal into the drain orifice leading down toward the toilet bowl. Bright studio lighting highlighting realistic porcelain ceramic textures, water refractions, and flexible rubber material. Upper and lower third of the composition feature clean neutral background space reserved for text placement. Photorealistic rendering, clear focus on the valve interface, physically accurate plumbing components, no text, no visual labels, no logos, no watermarks, no fake brand names.",
+  "visual_story": "The visual uses a clear cross-sectional diagram of a toilet tank to expose a hidden point of water loss. Viewers will notice the rubber flapper valve seated over the drain orifice at the bottom of the tank. The highlighted edge shows subtle warping on the seal surface, allowing water to trickle continuously into the bowl. This visual directly explains why water bills increase even when there are no visible puddles or external leaks on the bathroom floor.",
   "on_image_text": {
-    "hook": "Is Your Toilet Leaking Silently?",
-    "explanation": "A worn flapper seal allows tank water to continuously seep into the bowl without making a sound.",
-    "callout": "Flapper Seal Leak",
-    "takeaway": "Add food dye to the tank water. If color appears in the bowl within 15 minutes without flushing, replace the flapper."
+    "hook": "SILENT WATER WASTE AT HOME",
+    "explanation": "A warped flapper seal lets tank water continuously trickle into the toilet bowl unnoticed.",
+    "callout": "Warped Rubber Flapper Seal",
+    "takeaway": "Test your tank with food dye; replace soft or deformed flappers to prevent daily water loss."
   },
   "hashtags": [
-    "#PlumbingEducation",
-    "#LeakDetection",
-    "#ToiletRepair",
-    "#PlumbingTips",
-    "#HomeMaintenance",
-    "#PlumbingApprentice",
-    "#WaterConservation"
+    "#plumbingeducation",
+    "#watersavingtips",
+    "#plumbingrepair",
+    "#toiletrepair",
+    "#apprenticeplumber",
+    "#homeplumbing",
+    "#oromplan1"
   ],
   "reel_enabled": false,
   "reel_file": null
