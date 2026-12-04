@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-04",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Gurgling Drains and Vent Blockages",
+  "description": "When a fixture gurgles or drains slowly despite a clear branch pipe, the root cause is often a compromised ventilation system. Plumbing vents maintain atmospheric pressure within the drainage network, allowing waste water to flow freely while preserving the water barrier in P-traps. A blockage in the vent stack creates negative pressure as water moves through the pipe. To equalize this vacuum, the system pulls air through the nearest fixture trap, siphoning out the water seal and producing a distinct gurgling sound. Inspecting vent terminals for debris or testing air admittance valves helps isolate vent-related drainage issues before unneeded snaking.",
+  "hashtags": [
+    "plumbing",
+    "drainage",
+    "ventilation",
+    "troubleshooting",
+    "plumbingskills"
+  ],
+  "caption": "Troubleshooting Gurgling Drains and Vent Blockages\n\nWhen a fixture gurgles or drains slowly despite a clear branch pipe, the root cause is often a compromised ventilation system. Plumbing vents maintain atmospheric pressure within the drainage network, allowing waste water to flow freely while preserving the water barrier in P-traps. A blockage in the vent stack creates negative pressure as water moves through the pipe. To equalize this vacuum, the system pulls air through the nearest fixture trap, siphoning out the water seal and producing a distinct gurgling sound. Inspecting vent terminals for debris or testing air admittance valves helps isolate vent-related drainage issues before unneeded snaking.\n\nplumbing drainage ventilation troubleshooting plumbingskills",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-04/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-04/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
