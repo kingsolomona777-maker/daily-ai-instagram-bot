@@ -1,0 +1,30 @@
+{
+  "package_date": "2026-12-06",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Diagnostic Guide: Gurgling Drains and Vent Blockages",
+  "description": "Gurgling noises from plumbing fixtures often indicate a ventilation issue rather than a standard drain blockage. When a roof vent stack becomes obstructed by bird nests, leaves, or ice, discharging wastewater creates negative atmospheric pressure within the pipe system. This vacuum pulls air through the nearest fixture P-trap, siphoning away its water seal. Without a complete water seal, sewer gas can freely enter living spaces. Inspecting the roof termination point and verifying vent clear paths prevents misdiagnosing a simple ventilation restriction as a main line clog.",
+  "hashtags": [
+    "plumbing",
+    "drainage",
+    "ventilation",
+    "troubleshooting",
+    "plumberlife",
+    "tradesman"
+  ],
+  "caption": "Diagnostic Guide: Gurgling Drains and Vent Blockages\n\nGurgling noises from plumbing fixtures often indicate a ventilation issue rather than a standard drain blockage. When a roof vent stack becomes obstructed by bird nests, leaves, or ice, discharging wastewater creates negative atmospheric pressure within the pipe system. This vacuum pulls air through the nearest fixture P-trap, siphoning away its water seal. Without a complete water seal, sewer gas can freely enter living spaces. Inspecting the roof termination point and verifying vent clear paths prevents misdiagnosing a simple ventilation restriction as a main line clog.\n\nplumbing drainage ventilation troubleshooting plumberlife tradesman",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-06/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-06/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
