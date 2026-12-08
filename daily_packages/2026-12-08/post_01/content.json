@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-08",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Your Drain Gurgles and Smells",
+  "description": "When a drainage system lacks proper venting or experiences a blocked vent, water flowing down the pipe creates a negative pressure differential. This atmospheric vacuum pulls water directly out of the fixture's P-trap seal—a process known as trap siphonage. Without this essential water barrier, foul sewer gases flow directly into the living space, often accompanied by a distinct gurgling noise. Diagnosing trap seal loss requires checking vent terminals for blockages and verifying that the branch line drainage geometry complies with proper venting rules to maintain safe atmospheric balance.",
+  "hashtags": [
+    "#plumbing",
+    "#plumbingeducation",
+    "#drainage",
+    "#ptrap",
+    "#tradeschool"
+  ],
+  "caption": "Why Your Drain Gurgles and Smells\n\nWhen a drainage system lacks proper venting or experiences a blocked vent, water flowing down the pipe creates a negative pressure differential. This atmospheric vacuum pulls water directly out of the fixture's P-trap seal—a process known as trap siphonage. Without this essential water barrier, foul sewer gases flow directly into the living space, often accompanied by a distinct gurgling noise. Diagnosing trap seal loss requires checking vent terminals for blockages and verifying that the branch line drainage geometry complies with proper venting rules to maintain safe atmospheric balance.\n\n#plumbing #plumbingeducation #drainage #ptrap #tradeschool",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-08/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-08/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
