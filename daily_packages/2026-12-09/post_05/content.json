@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-09",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Trap Siphonage and Vent Blockages",
+  "description": "When a plumbing fixture gurgles or smells like sewer gas, the issue often stems from poor vent pipe circulation. Drainage systems rely on atmospheric air pressure to maintain water seals within P-traps. If a vent pipe becomes clogged by debris or was improperly installed, discharging water creates a negative pressure siphon. This vacuum pulls the protective water seal out of the trap, allowing sewer gases to enter living spaces. Inspecting roof vent terminals for bird nests or debris and checking for improper wet-vent configurations helps restore proper atmospheric balance and protect trap seals.",
+  "hashtags": [
+    "#PlumbingTips",
+    "#DrainageFundamentals",
+    "#PlumbingTroubleshooting",
+    "#VentSystem",
+    "#PTrap"
+  ],
+  "caption": "Troubleshooting Trap Siphonage and Vent Blockages\n\nWhen a plumbing fixture gurgles or smells like sewer gas, the issue often stems from poor vent pipe circulation. Drainage systems rely on atmospheric air pressure to maintain water seals within P-traps. If a vent pipe becomes clogged by debris or was improperly installed, discharging water creates a negative pressure siphon. This vacuum pulls the protective water seal out of the trap, allowing sewer gases to enter living spaces. Inspecting roof vent terminals for bird nests or debris and checking for improper wet-vent configurations helps restore proper atmospheric balance and protect trap seals.\n\n#PlumbingTips #DrainageFundamentals #PlumbingTroubleshooting #VentSystem #PTrap",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-09/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-09/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

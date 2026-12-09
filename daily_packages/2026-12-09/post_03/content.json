@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-09",
+  "slot": 3,
+  "lesson_number": 3,
+  "content_type": "reel",
+  "role": "common_mistake",
+  "lesson_type": "common_mistake",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "waste pipes",
+  "title": "Horizontal Waste Line Fitting Selection",
+  "description": "A common mistake when running horizontal waste pipes is using a standard sanitary tee to join two horizontal lines. Standard sanitary tees are designed primarily for transitioning from horizontal flow to vertical flow. When installed in a horizontal-to-horizontal branch, waste solids can settle inside the tee fitting, leading to frequent blockages and insufficient self-cleansing flow velocity. Plumbing codes and standard trade practices require using a combination wye and eighth bend or a long-turn fitting for horizontal junctions to direct waste smoothly downstream.",
+  "hashtags": [
+    "#plumbing",
+    "#drainage",
+    "#plumbingtips",
+    "#tradeschool",
+    "#piping"
+  ],
+  "caption": "Horizontal Waste Line Fitting Selection\n\nA common mistake when running horizontal waste pipes is using a standard sanitary tee to join two horizontal lines. Standard sanitary tees are designed primarily for transitioning from horizontal flow to vertical flow. When installed in a horizontal-to-horizontal branch, waste solids can settle inside the tee fitting, leading to frequent blockages and insufficient self-cleansing flow velocity. Plumbing codes and standard trade practices require using a combination wye and eighth bend or a long-turn fitting for horizontal junctions to direct waste smoothly downstream.\n\n#plumbing #drainage #plumbingtips #tradeschool #piping",
+  "schedule_time": "11:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-09/post_03/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-09/post_03/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
