@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-10",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Gurgling Drains and Vent Blockages",
+  "description": "Gurgling noises in fixture drains often indicate a ventilation problem rather than a main line clog. When water flows down a waste pipe without proper airflow, it creates negative pressure that pulls air through nearby fixture P-traps. This vacuum effect siphons out the water seal, allowing sewer gases to enter the building. Common causes include debris blocking the roof vent stack, improperly installed Air Admittance Valves, or undersized vent piping. Checking roof vents for bird nests or leaf buildup and verifying valve operation are critical first steps in restoring balanced atmospheric pressure to the drainage system.",
+  "hashtags": [
+    "#PlumbingTips",
+    "#DrainVentilation",
+    "#PlumbingTroubleshooting",
+    "#PTrap",
+    "#TradesEducation"
+  ],
+  "caption": "Troubleshooting Gurgling Drains and Vent Blockages\n\nGurgling noises in fixture drains often indicate a ventilation problem rather than a main line clog. When water flows down a waste pipe without proper airflow, it creates negative pressure that pulls air through nearby fixture P-traps. This vacuum effect siphons out the water seal, allowing sewer gases to enter the building. Common causes include debris blocking the roof vent stack, improperly installed Air Admittance Valves, or undersized vent piping. Checking roof vents for bird nests or leaf buildup and verifying valve operation are critical first steps in restoring balanced atmospheric pressure to the drainage system.\n\n#PlumbingTips #DrainVentilation #PlumbingTroubleshooting #PTrap #TradesEducation",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-10/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-10/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

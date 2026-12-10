@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-10",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Drains Gurgle: Understanding Venting Issues",
+  "description": "Gurgling sounds in a drainage system usually indicate an airflow issue rather than a simple obstruction. When waste flows through a drainage pipe without proper venting, it creates a negative pressure zone behind the rushing water. This vacuum pulls air through the nearest available opening, which is often a sink or fixture P-trap. As air is sucked through the water seal, it creates a distinct gurgling noise and can siphon out the water seal entirely. Unvented or clogged plumbing vents prevent atmospheric pressure equalization, leading to noisy drains and potential sewer gas entry.",
+  "hashtags": [
+    "#plumbing",
+    "#drainage",
+    "#plumbingtips",
+    "#venting",
+    "#trades"
+  ],
+  "caption": "Why Drains Gurgle: Understanding Venting Issues\n\nGurgling sounds in a drainage system usually indicate an airflow issue rather than a simple obstruction. When waste flows through a drainage pipe without proper venting, it creates a negative pressure zone behind the rushing water. This vacuum pulls air through the nearest available opening, which is often a sink or fixture P-trap. As air is sucked through the water seal, it creates a distinct gurgling noise and can siphon out the water seal entirely. Unvented or clogged plumbing vents prevent atmospheric pressure equalization, leading to noisy drains and potential sewer gas entry.\n\n#plumbing #drainage #plumbingtips #venting #trades",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-10/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-10/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
