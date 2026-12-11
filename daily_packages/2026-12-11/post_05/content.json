@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-11",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Gurgling Drains and Vent Stack Blockages",
+  "description": "When a sink or tub gurgles during discharge, the underlying issue is often a vent ventilation failure rather than a standard drain clog. Drainage systems require atmospheric pressure to allow water to flow freely down the pipe. If the vent stack is obstructed by debris or ice, flowing water creates a vacuum in the line. This negative pressure pulls air through the path of least resistance: the water seal inside nearby P-traps. Identifying a gurgling sound early allows plumbers to clean the vent stack or service air admittance valves before sewer gases siphon back into the living space.",
+  "hashtags": [
+    "PlumbingTips",
+    "DrainageFundamentals",
+    "PlumbingTroubleshooting",
+    "Ventilation",
+    "PlumbingMaintenance"
+  ],
+  "caption": "Troubleshooting Gurgling Drains and Vent Stack Blockages\n\nWhen a sink or tub gurgles during discharge, the underlying issue is often a vent ventilation failure rather than a standard drain clog. Drainage systems require atmospheric pressure to allow water to flow freely down the pipe. If the vent stack is obstructed by debris or ice, flowing water creates a vacuum in the line. This negative pressure pulls air through the path of least resistance: the water seal inside nearby P-traps. Identifying a gurgling sound early allows plumbers to clean the vent stack or service air admittance valves before sewer gases siphon back into the living space.\n\nPlumbingTips DrainageFundamentals PlumbingTroubleshooting Ventilation PlumbingMaintenance",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-11/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-11/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
