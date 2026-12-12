@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-12",
+  "slot": 7,
+  "lesson_number": 7,
+  "content_type": "reel",
+  "role": "installation_principle",
+  "lesson_type": "installation_principle",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "common plumbing mistakes",
+  "title": "Why S-Traps Fail: Understanding Trap Siphonage",
+  "description": "An S-trap lacks a proper vent connection, causing water flowing through the fixture to create a siphon effect. As the discharge pulls down the drain pipe, atmospheric pressure pulls the water seal right out of the trap bend. Without a standing water seal, sewer gases can freely enter the living space. Replacing an unvented S-trap with a properly vented P-trap or installing an Air Admittance Valve where permitted maintains the protective trap seal and keeps drainage systems safe and compliant. Always verify local plumbing codes prior to making trap modifications.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DWVSystems",
+    "#PlumbingMistakes",
+    "#PTrap",
+    "#PlumbingCode"
+  ],
+  "caption": "Why S-Traps Fail: Understanding Trap Siphonage\n\nAn S-trap lacks a proper vent connection, causing water flowing through the fixture to create a siphon effect. As the discharge pulls down the drain pipe, atmospheric pressure pulls the water seal right out of the trap bend. Without a standing water seal, sewer gases can freely enter the living space. Replacing an unvented S-trap with a properly vented P-trap or installing an Air Admittance Valve where permitted maintains the protective trap seal and keeps drainage systems safe and compliant. Always verify local plumbing codes prior to making trap modifications.\n\n#PlumbingEducation #DWVSystems #PlumbingMistakes #PTrap #PlumbingCode",
+  "schedule_time": "19:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-12/post_07/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-12/post_07/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

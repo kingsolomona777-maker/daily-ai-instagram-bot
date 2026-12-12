@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-12",
+  "slot": 3,
+  "lesson_number": 3,
+  "content_type": "reel",
+  "role": "common_mistake",
+  "lesson_type": "common_mistake",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "waste pipes",
+  "title": "Avoid Using Double Sanitary Tees for Back-to-Back Horizontal Drainage",
+  "description": "Installing a standard double sanitary tee to connect two back-to-back horizontal waste pipes into a vertical stack can cause cross-discharge issues. When one fixture drains, waste water can shoot across into the opposite fixture's trap arm, leading to clogs and improper venting. To maintain smooth flow, modern plumbing standards require a double fixture fitting or double combination wye with directional sweeps. This directs waste downward into the main stack without backing up into the opposite branch. Always verify local plumbing code requirements for back-to-back fixture connections.",
+  "hashtags": [
+    "#PlumbingTips",
+    "#Drainage",
+    "#WastePipes",
+    "#PlumbingCode",
+    "#Tradesperson"
+  ],
+  "caption": "Avoid Using Double Sanitary Tees for Back-to-Back Horizontal Drainage\n\nInstalling a standard double sanitary tee to connect two back-to-back horizontal waste pipes into a vertical stack can cause cross-discharge issues. When one fixture drains, waste water can shoot across into the opposite fixture's trap arm, leading to clogs and improper venting. To maintain smooth flow, modern plumbing standards require a double fixture fitting or double combination wye with directional sweeps. This directs waste downward into the main stack without backing up into the opposite branch. Always verify local plumbing code requirements for back-to-back fixture connections.\n\n#PlumbingTips #Drainage #WastePipes #PlumbingCode #Tradesperson",
+  "schedule_time": "11:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-12/post_03/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-12/post_03/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
