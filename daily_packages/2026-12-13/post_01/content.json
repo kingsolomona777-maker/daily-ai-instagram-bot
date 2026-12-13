@@ -1,0 +1,28 @@
+{
+  "package_date": "2026-12-13",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Your Drains Gurgle and Drain Slowly",
+  "description": "When a plumbing fixture gurgles or drains slowly despite clean pipes, improper venting is often the root cause. Drainage systems rely on atmospheric air pressure supplied through vent stacks to allow water to flow freely down the waste lines. Without an adequate air supply, moving wastewater creates a vacuum inside the pipe network. This suction pulls air through the nearest water seals, such as P-traps, resulting in distinct gurgling sounds and sluggish drainage. If left uncorrected, siphonage can empty trap seals entirely, allowing sewer gases to enter living spaces. Proper vent sizing and clear vent terminations ensure balanced pressure throughout the system.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DrainageSystems",
+    "#PlumbingVenting",
+    "#TradeKnowledge"
+  ],
+  "caption": "Why Your Drains Gurgle and Drain Slowly\n\nWhen a plumbing fixture gurgles or drains slowly despite clean pipes, improper venting is often the root cause. Drainage systems rely on atmospheric air pressure supplied through vent stacks to allow water to flow freely down the waste lines. Without an adequate air supply, moving wastewater creates a vacuum inside the pipe network. This suction pulls air through the nearest water seals, such as P-traps, resulting in distinct gurgling sounds and sluggish drainage. If left uncorrected, siphonage can empty trap seals entirely, allowing sewer gases to enter living spaces. Proper vent sizing and clear vent terminations ensure balanced pressure throughout the system.\n\n#PlumbingEducation #DrainageSystems #PlumbingVenting #TradeKnowledge",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-13/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-13/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
