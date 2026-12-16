@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-16",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Sewer Gas Ignores Your Drain Trap",
+  "description": "Sewer gas entering a building is often caused by a lost liquid seal inside the P-trap. When a plumbing fixture sits unused for extended periods, standing water evaporates, removing the physical barrier between sewer air and the living space. Alternatively, improper drainage pressure equalization can siphon water out of the trap as downstream wastewater flows. Without adequate atmospheric venting through the DWV stack, dynamic negative pressure pulls the trap water seal into the drain line. Inspecting vent stacks, checking trap seals, and refilling dry traps are critical diagnostic steps for persistent drainage odors.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DrainageSystems",
+    "#PlumbingTips",
+    "#SewerGas",
+    "#DWV"
+  ],
+  "caption": "Why Sewer Gas Ignores Your Drain Trap\n\nSewer gas entering a building is often caused by a lost liquid seal inside the P-trap. When a plumbing fixture sits unused for extended periods, standing water evaporates, removing the physical barrier between sewer air and the living space. Alternatively, improper drainage pressure equalization can siphon water out of the trap as downstream wastewater flows. Without adequate atmospheric venting through the DWV stack, dynamic negative pressure pulls the trap water seal into the drain line. Inspecting vent stacks, checking trap seals, and refilling dry traps are critical diagnostic steps for persistent drainage odors.\n\n#PlumbingEducation #DrainageSystems #PlumbingTips #SewerGas #DWV",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-16/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-16/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
