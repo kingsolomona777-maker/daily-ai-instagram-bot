@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-17",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Siphonage and Gurgling Drains",
+  "description": "Gurgling noises coming from a fixture drain often indicate a venting issue rather than a simple clog. When water flows down a drain line without adequate airflow behind it, a negative pressure zone forms. This vacuum pulls air through the path of least resistance, which is often the water seal inside a nearby P-trap. As air bubbles pull through the trap seal, a distinct gurgling sound is produced, potentially leaving the trap empty and allowing sewer gases into the building. Inspecting vent stacks for blockages or checking for missing vents is crucial for resolving trap siphonage.",
+  "hashtags": [
+    "plumbing",
+    "drainage",
+    "troubleshooting",
+    "plumbingeducation",
+    "tradesman"
+  ],
+  "caption": "Troubleshooting Siphonage and Gurgling Drains\n\nGurgling noises coming from a fixture drain often indicate a venting issue rather than a simple clog. When water flows down a drain line without adequate airflow behind it, a negative pressure zone forms. This vacuum pulls air through the path of least resistance, which is often the water seal inside a nearby P-trap. As air bubbles pull through the trap seal, a distinct gurgling sound is produced, potentially leaving the trap empty and allowing sewer gases into the building. Inspecting vent stacks for blockages or checking for missing vents is crucial for resolving trap siphonage.\n\nplumbing drainage troubleshooting plumbingeducation tradesman",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-17/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-17/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
