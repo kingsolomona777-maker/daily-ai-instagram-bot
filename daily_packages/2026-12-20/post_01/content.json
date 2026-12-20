@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-20",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Drains Gurgle: Understanding Drainage Siphonage",
+  "description": "When water drains slowly and makes a distinct gurgling sound, the underlying issue is often improper venting rather than a simple clog. As wastewater flows down an unvented or blocked drainage pipe, it creates a negative air pressure differential behind the water column. Seeking equilibrium, the system pulls replacement air through the nearest liquid seal—usually a sink or shower P-trap. This air displacement breaks the water seal, bubbling through the trap and causing the characteristic gurgling noise while allowing sewer gases to enter the building. Proper plumbing vent installation ensures stable atmospheric pressure throughout the drainage network.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DrainageSystems",
+    "#PlumbingTips",
+    "#Tradespeople",
+    "#ApprenticePlumber"
+  ],
+  "caption": "Why Drains Gurgle: Understanding Drainage Siphonage\n\nWhen water drains slowly and makes a distinct gurgling sound, the underlying issue is often improper venting rather than a simple clog. As wastewater flows down an unvented or blocked drainage pipe, it creates a negative air pressure differential behind the water column. Seeking equilibrium, the system pulls replacement air through the nearest liquid seal—usually a sink or shower P-trap. This air displacement breaks the water seal, bubbling through the trap and causing the characteristic gurgling noise while allowing sewer gases to enter the building. Proper plumbing vent installation ensures stable atmospheric pressure throughout the drainage network.\n\n#PlumbingEducation #DrainageSystems #PlumbingTips #Tradespeople #ApprenticePlumber",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-20/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-20/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
