@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-22",
+  "slot": 7,
+  "lesson_number": 7,
+  "content_type": "reel",
+  "role": "installation_principle",
+  "lesson_type": "installation_principle",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "common plumbing mistakes",
+  "title": "Why S-Traps Fail in Modern Drainage Systems",
+  "description": "An S-trap is a common installation mistake in modern residential plumbing. Unlike a properly vented P-trap, an S-trap curves down directly into the floor without a dedicated vent line. As wastewater flows rapidly through the double curve, it creates a siphoning action that pulls water out of the trap seal. Without this water barrier, dangerous sewer gases can enter the building. Modern plumbing codes require a P-trap connected to a sanitary tee and vent stack to break the vacuum. Always check local codes to ensure trap configurations maintain a self-cleaning flow while protecting the water seal.",
+  "hashtags": [
+    "#plumbing",
+    "#drainage",
+    "#plumbingmistakes",
+    "#ptrap",
+    "#plumbingeducation"
+  ],
+  "caption": "Why S-Traps Fail in Modern Drainage Systems\n\nAn S-trap is a common installation mistake in modern residential plumbing. Unlike a properly vented P-trap, an S-trap curves down directly into the floor without a dedicated vent line. As wastewater flows rapidly through the double curve, it creates a siphoning action that pulls water out of the trap seal. Without this water barrier, dangerous sewer gases can enter the building. Modern plumbing codes require a P-trap connected to a sanitary tee and vent stack to break the vacuum. Always check local codes to ensure trap configurations maintain a self-cleaning flow while protecting the water seal.\n\n#plumbing #drainage #plumbingmistakes #ptrap #plumbingeducation",
+  "schedule_time": "19:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-22/post_07/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-22/post_07/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
