@@ -1,0 +1,30 @@
+{
+  "package_date": "2026-12-23",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Gurgling Sinks and Venting Issues",
+  "description": "When a fixture gurgles while draining another, it often indicates a ventilation problem rather than a simple clogged line. Drain systems rely on proper venting to balance atmospheric pressure and protect the P-trap seal. Without adequate airflow, flowing wastewater creates a vacuum, pulling air through the nearest P-trap and stripping its water seal. This dry trap allows sewer gas to escape into the building. Troubleshooting involves inspecting vent terminals on the roof for blockages like leaves or bird nests, verifying correct pipe sizing, and testing mechanical Air Admittance Valves (AAVs) that may have failed closed.",
+  "hashtags": [
+    "#plumbing",
+    "#plumbinglife",
+    "#drainage",
+    "#venting",
+    "#troubleshooting",
+    "#tradeknowledge"
+  ],
+  "caption": "Troubleshooting Gurgling Sinks and Venting Issues\n\nWhen a fixture gurgles while draining another, it often indicates a ventilation problem rather than a simple clogged line. Drain systems rely on proper venting to balance atmospheric pressure and protect the P-trap seal. Without adequate airflow, flowing wastewater creates a vacuum, pulling air through the nearest P-trap and stripping its water seal. This dry trap allows sewer gas to escape into the building. Troubleshooting involves inspecting vent terminals on the roof for blockages like leaves or bird nests, verifying correct pipe sizing, and testing mechanical Air Admittance Valves (AAVs) that may have failed closed.\n\n#plumbing #plumbinglife #drainage #venting #troubleshooting #tradeknowledge",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-23/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-23/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
