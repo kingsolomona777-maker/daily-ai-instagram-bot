@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-24",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Drains Gurgle: Understanding Venting Issues",
+  "description": "When a plumbing fixture gurgles while draining, the root cause is often negative air pressure inside the drainage system. Proper Drain-Waste-Vent (DWV) piping introduces atmospheric pressure to balance fluid flow. Without adequate venting, water moving down the line acts like a piston, pulling air through nearby P-traps. This siphons out the standing water seal, allowing foul sewer gas to enter occupied living spaces. Always check roof vent terminals for bird nests or debris blockages when troubleshooting gurgling fixtures, or evaluate whether an Air Admittance Valve (AAV) is required for newly added branch lines.",
+  "hashtags": [
+    "#plumbing",
+    "#drainage",
+    "#plumbinglife",
+    "#plumbingeducation",
+    "#tradeknowledge"
+  ],
+  "caption": "Why Drains Gurgle: Understanding Venting Issues\n\nWhen a plumbing fixture gurgles while draining, the root cause is often negative air pressure inside the drainage system. Proper Drain-Waste-Vent (DWV) piping introduces atmospheric pressure to balance fluid flow. Without adequate venting, water moving down the line acts like a piston, pulling air through nearby P-traps. This siphons out the standing water seal, allowing foul sewer gas to enter occupied living spaces. Always check roof vent terminals for bird nests or debris blockages when troubleshooting gurgling fixtures, or evaluate whether an Air Admittance Valve (AAV) is required for newly added branch lines.\n\n#plumbing #drainage #plumbinglife #plumbingeducation #tradeknowledge",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-24/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-24/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
