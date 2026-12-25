@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-25",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Drains Gurgle: Understanding Air Flow in Drainage Systems",
+  "description": "When a plumbing fixture gurgles after being emptied, it usually points to an air pressure imbalance within the drainage system. As wastewater moves through drain lines, it creates negative pressure behind the fluid column. A properly designed venting system introduces atmospheric air to equalize this pressure instantly. If a vent stack is obstructed, undersized, or improperly installed, the falling water pulls air from the path of least resistance—often pulling it directly through nearby P-trap seals. This siphoning action produces the characteristic gurgling noise and can compromise the protective water barrier.",
+  "hashtags": [
+    "#PlumbingBasics",
+    "#DrainageSystems",
+    "#PlumbingTips",
+    "#Tradesman",
+    "#PlumbingEducation"
+  ],
+  "caption": "Why Drains Gurgle: Understanding Air Flow in Drainage Systems\n\nWhen a plumbing fixture gurgles after being emptied, it usually points to an air pressure imbalance within the drainage system. As wastewater moves through drain lines, it creates negative pressure behind the fluid column. A properly designed venting system introduces atmospheric air to equalize this pressure instantly. If a vent stack is obstructed, undersized, or improperly installed, the falling water pulls air from the path of least resistance—often pulling it directly through nearby P-trap seals. This siphoning action produces the characteristic gurgling noise and can compromise the protective water barrier.\n\n#PlumbingBasics #DrainageSystems #PlumbingTips #Tradesman #PlumbingEducation",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-25/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-25/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
