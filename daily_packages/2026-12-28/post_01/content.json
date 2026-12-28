@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-28",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Your Sink Gurgles When Draining",
+  "description": "A gurgling sound in a drainage system is a common symptom of air pressure imbalance rather than a simple pipe blockage. When wastewater flows down an unvented or restricted drain line, it creates negative atmospheric pressure behind the moving liquid. This suction pulls air directly through the water seal in nearby P-traps, producing a distinct gurgling noise and risking trap siphonage. Proper vent pipe installation allows air to enter the system freely, equalizing pressure so water drains smoothly by gravity without breaking the essential water seals designed to protect building occupants from sewer gases.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DrainageSystems",
+    "#PlumbingTips",
+    "#Tradesperson",
+    "#SewerVent"
+  ],
+  "caption": "Why Your Sink Gurgles When Draining\n\nA gurgling sound in a drainage system is a common symptom of air pressure imbalance rather than a simple pipe blockage. When wastewater flows down an unvented or restricted drain line, it creates negative atmospheric pressure behind the moving liquid. This suction pulls air directly through the water seal in nearby P-traps, producing a distinct gurgling noise and risking trap siphonage. Proper vent pipe installation allows air to enter the system freely, equalizing pressure so water drains smoothly by gravity without breaking the essential water seals designed to protect building occupants from sewer gases.\n\n#PlumbingEducation #DrainageSystems #PlumbingTips #Tradesperson #SewerVent",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-28/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-28/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
