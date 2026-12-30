@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-30",
+  "slot": 7,
+  "lesson_number": 7,
+  "content_type": "reel",
+  "role": "installation_principle",
+  "lesson_type": "installation_principle",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "common plumbing mistakes",
+  "title": "Sanitary Tee on Horizontal Runs: Why It Fails",
+  "description": "Installing a standard sanitary tee flat on a horizontal drainage line is a common installation mistake. Sanitary tees feature a short-radius sweep designed exclusively for transitioning flow from horizontal to vertical runs. When installed flat in horizontal branch lines, the sharp turn disrupts waste flow, reduces velocity, and promotes solid waste buildup, leading to frequent line blockages. Plumbing standards require using a combination wye and one-eighth bend (or a long-sweep wye) for horizontal-to-horizontal directional changes. This creates a gradual 45-degree entrance path that maintains liquid momentum and carries solids effectively through the drainage network.",
+  "hashtags": [
+    "#plumbingeducation",
+    "#drainage",
+    "#plumbingskills",
+    "#codecompliance",
+    "#tradecraft"
+  ],
+  "caption": "Sanitary Tee on Horizontal Runs: Why It Fails\n\nInstalling a standard sanitary tee flat on a horizontal drainage line is a common installation mistake. Sanitary tees feature a short-radius sweep designed exclusively for transitioning flow from horizontal to vertical runs. When installed flat in horizontal branch lines, the sharp turn disrupts waste flow, reduces velocity, and promotes solid waste buildup, leading to frequent line blockages. Plumbing standards require using a combination wye and one-eighth bend (or a long-sweep wye) for horizontal-to-horizontal directional changes. This creates a gradual 45-degree entrance path that maintains liquid momentum and carries solids effectively through the drainage network.\n\n#plumbingeducation #drainage #plumbingskills #codecompliance #tradecraft",
+  "schedule_time": "19:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-30/post_07/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-30/post_07/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
