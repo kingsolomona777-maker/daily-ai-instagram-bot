@@ -1,0 +1,30 @@
+{
+  "package_date": "2026-12-31",
+  "slot": 7,
+  "lesson_number": 7,
+  "content_type": "reel",
+  "role": "installation_principle",
+  "lesson_type": "installation_principle",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "common plumbing mistakes",
+  "title": "Why S-Traps Siphon Water Seals",
+  "description": "S-traps were once standard in residential plumbing, but modern building codes prohibit them in new installations due to self-siphoning risks. When liquid rapidly discharges down an unvented S-trap, the steep downward flow creates a siphon effect that pulls water out of the trap bend. This leaves the trap empty, allowing foul sewer gases to enter living spaces. Upgrading an obsolete S-trap configuration to a properly vented P-trap or integrating an approved Air Admittance Valve (AAV) maintains atmospheric pressure equilibrium and preserves the protective water seal after every discharge.",
+  "hashtags": [
+    "#plumbing",
+    "#drainage",
+    "#plumbingcodes",
+    "#tradeschool",
+    "#plumbingmistakes",
+    "#ptrap"
+  ],
+  "caption": "Why S-Traps Siphon Water Seals\n\nS-traps were once standard in residential plumbing, but modern building codes prohibit them in new installations due to self-siphoning risks. When liquid rapidly discharges down an unvented S-trap, the steep downward flow creates a siphon effect that pulls water out of the trap bend. This leaves the trap empty, allowing foul sewer gases to enter living spaces. Upgrading an obsolete S-trap configuration to a properly vented P-trap or integrating an approved Air Admittance Valve (AAV) maintains atmospheric pressure equilibrium and preserves the protective water seal after every discharge.\n\n#plumbing #drainage #plumbingcodes #tradeschool #plumbingmistakes #ptrap",
+  "schedule_time": "19:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-31/post_07/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-31/post_07/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

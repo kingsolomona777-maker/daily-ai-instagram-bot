@@ -1,0 +1,29 @@
+{
+  "package_date": "2026-12-31",
+  "slot": 3,
+  "lesson_number": 3,
+  "content_type": "reel",
+  "role": "common_mistake",
+  "lesson_type": "common_mistake",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "waste pipes",
+  "title": "Why Sanitary Tees Fail on Horizontal Waste Lines",
+  "description": "A frequent error in drain, waste, and vent installations is using a standard sanitary tee to join horizontal drain lines. Sanitary tees are engineered specifically for vertical-to-horizontal transitions or vent connections. When installed horizontally, the short-radius turn restricts liquid flow and causes solids to strike the pipe wall directly. This lack of a smooth sweep leads to frequent blockages, inefficient scouring, and potential drain backup. To maintain smooth gravity flow and meet standard plumbing codes, horizontal-to-horizontal branch connections must always use a combination wye and eighth bend or a long-turn tee-wye fitting.",
+  "hashtags": [
+    "plumbing",
+    "drainage",
+    "plumbinglife",
+    "tradecraft",
+    "plumbingtools"
+  ],
+  "caption": "Why Sanitary Tees Fail on Horizontal Waste Lines\n\nA frequent error in drain, waste, and vent installations is using a standard sanitary tee to join horizontal drain lines. Sanitary tees are engineered specifically for vertical-to-horizontal transitions or vent connections. When installed horizontally, the short-radius turn restricts liquid flow and causes solids to strike the pipe wall directly. This lack of a smooth sweep leads to frequent blockages, inefficient scouring, and potential drain backup. To maintain smooth gravity flow and meet standard plumbing codes, horizontal-to-horizontal branch connections must always use a combination wye and eighth bend or a long-turn tee-wye fitting.\n\nplumbing drainage plumbinglife tradecraft plumbingtools",
+  "schedule_time": "11:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2026-12-31/post_03/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2026-12-31/post_03/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
