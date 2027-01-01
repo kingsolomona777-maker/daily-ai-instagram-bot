@@ -1,0 +1,29 @@
+{
+  "package_date": "2027-01-01",
+  "slot": 1,
+  "lesson_number": 1,
+  "content_type": "reel",
+  "role": "problem_and_cause",
+  "lesson_type": "problem_and_cause",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Why Your Drains Gurgle When You Flush",
+  "description": "When a drain gurgles during a toilet flush or heavy water discharge, it usually indicates a pressure imbalance within the drainage system. Proper drainage relies on adequate venting to maintain atmospheric pressure inside the pipes. When vent stacks become blocked by debris, bird nests, or improper installation, flowing water creates negative pressure inside the line. This vacuum forces air to pull through nearby fixture traps, causing the audible gurgling sound and disrupting the protective trap seal. Inspecting roof vent terminals and checking for local line restrictions are key first steps in solving persistent drainage noise.",
+  "hashtags": [
+    "#PlumbingEducation",
+    "#DrainageSystems",
+    "#PlumbingTips",
+    "#Venting",
+    "#PlumbingProblems"
+  ],
+  "caption": "Why Your Drains Gurgle When You Flush\n\nWhen a drain gurgles during a toilet flush or heavy water discharge, it usually indicates a pressure imbalance within the drainage system. Proper drainage relies on adequate venting to maintain atmospheric pressure inside the pipes. When vent stacks become blocked by debris, bird nests, or improper installation, flowing water creates negative pressure inside the line. This vacuum forces air to pull through nearby fixture traps, causing the audible gurgling sound and disrupting the protective trap seal. Inspecting roof vent terminals and checking for local line restrictions are key first steps in solving persistent drainage noise.\n\n#PlumbingEducation #DrainageSystems #PlumbingTips #Venting #PlumbingProblems",
+  "schedule_time": "07:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2027-01-01/post_01/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2027-01-01/post_01/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

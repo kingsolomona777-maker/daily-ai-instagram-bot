@@ -1,0 +1,29 @@
+{
+  "package_date": "2027-01-01",
+  "slot": 10,
+  "lesson_number": 10,
+  "content_type": "educational_visual",
+  "role": "professional_knowledge",
+  "lesson_type": "professional_tip",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Professional Tip: Maintaining Proper Drain Line Slope",
+  "description": "Correct slope is critical for gravity-fed drainage systems. If a horizontal drain line lacks sufficient fall, wastewater moves too slowly, leaving solid waste behind to accumulate and cause blockages. Conversely, excessive slope can cause liquids to flow faster than solid matter, separating the flow and leaving solids stranded inside the pipe. Standard installation requires a consistent downward grade specified by local plumbing codes. Always verify pitch using a level across the entire run before securing pipe hangers.",
+  "hashtags": [
+    "PlumbingTips",
+    "DrainageSystems",
+    "PipeSlope",
+    "PlumbingCode",
+    "ApprenticePlumber"
+  ],
+  "caption": "Professional Tip: Maintaining Proper Drain Line Slope\n\nCorrect slope is critical for gravity-fed drainage systems. If a horizontal drain line lacks sufficient fall, wastewater moves too slowly, leaving solid waste behind to accumulate and cause blockages. Conversely, excessive slope can cause liquids to flow faster than solid matter, separating the flow and leaving solids stranded inside the pipe. Standard installation requires a consistent downward grade specified by local plumbing codes. Always verify pitch using a level across the entire run before securing pipe hangers.\n\nPlumbingTips DrainageSystems PipeSlope PlumbingCode ApprenticePlumber",
+  "schedule_time": "23:30",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2027-01-01/post_10/image.jpg",
+  "reel_enabled": false,
+  "reel_file": null,
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

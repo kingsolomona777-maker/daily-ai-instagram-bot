@@ -1,0 +1,29 @@
+{
+  "package_date": "2027-01-01",
+  "slot": 9,
+  "lesson_number": 9,
+  "content_type": "reel",
+  "role": "myth_vs_fact",
+  "lesson_type": "myth_vs_fact",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drainage systems",
+  "title": "Myth vs. Fact: Do Plumbing Vents Only Vent Odors?",
+  "description": "Many people believe plumbing vent stacks exist solely to vent sewer gases outside the building. In reality, their primary structural function is air pressure equalization. When wastewater flows down a drain pipe, it creates a vacuum behind it. Without a proper air vent to break this negative pressure, the flowing water pulls air through the trap, siphoning out the standing water seal in P-traps. Once that trap seal is broken, sewer gases enter living spaces. Proper venting protects trap seals and prevents gurgling drains.",
+  "hashtags": [
+    "PlumbingFundamentals",
+    "DrainageSystems",
+    "PlumbingVents",
+    "PlumbingEducation",
+    "TradeSkills"
+  ],
+  "caption": "Myth vs. Fact: Do Plumbing Vents Only Vent Odors?\n\nMany people believe plumbing vent stacks exist solely to vent sewer gases outside the building. In reality, their primary structural function is air pressure equalization. When wastewater flows down a drain pipe, it creates a vacuum behind it. Without a proper air vent to break this negative pressure, the flowing water pulls air through the trap, siphoning out the standing water seal in P-traps. Once that trap seal is broken, sewer gases enter living spaces. Proper venting protects trap seals and prevents gurgling drains.\n\nPlumbingFundamentals DrainageSystems PlumbingVents PlumbingEducation TradeSkills",
+  "schedule_time": "22:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2027-01-01/post_09/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2027-01-01/post_09/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

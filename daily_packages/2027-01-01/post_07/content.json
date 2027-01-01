@@ -1,0 +1,29 @@
+{
+  "package_date": "2027-01-01",
+  "slot": 7,
+  "lesson_number": 7,
+  "content_type": "reel",
+  "role": "installation_principle",
+  "lesson_type": "installation_principle",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "common plumbing mistakes",
+  "title": "Why Horizontal Sanitary Tees Cause Blockages",
+  "description": "Installing a standard sanitary tee on a horizontal drain line is a frequent code violation that causes chronic blockages. Sanitary tees are designed primarily for transitioning from horizontal to vertical flow. When used horizontally, the short sweep fails to direct waste smoothly, allowing solids to accumulate at the junction. Code requires long-sweep fittings, such as a wye with a 1/8 bend or a combination wye, to maintain directional flow and prevent sludge buildup. Always verify local plumbing codes for approved fitting orientations to ensure self-scouring velocity throughout the drainage network.",
+  "hashtags": [
+    "#plumbingcode",
+    "#drainage",
+    "#plumbingskills",
+    "#plumbereducation",
+    "#dwv"
+  ],
+  "caption": "Why Horizontal Sanitary Tees Cause Blockages\n\nInstalling a standard sanitary tee on a horizontal drain line is a frequent code violation that causes chronic blockages. Sanitary tees are designed primarily for transitioning from horizontal to vertical flow. When used horizontally, the short sweep fails to direct waste smoothly, allowing solids to accumulate at the junction. Code requires long-sweep fittings, such as a wye with a 1/8 bend or a combination wye, to maintain directional flow and prevent sludge buildup. Always verify local plumbing codes for approved fitting orientations to ensure self-scouring velocity throughout the drainage network.\n\n#plumbingcode #drainage #plumbingskills #plumbereducation #dwv",
+  "schedule_time": "19:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2027-01-01/post_07/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2027-01-01/post_07/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}

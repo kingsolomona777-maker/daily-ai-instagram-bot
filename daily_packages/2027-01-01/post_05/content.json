@@ -1,0 +1,29 @@
+{
+  "package_date": "2027-01-01",
+  "slot": 5,
+  "lesson_number": 5,
+  "content_type": "reel",
+  "role": "troubleshooting",
+  "lesson_type": "troubleshooting",
+  "knowledge_path": "Drainage Fundamentals",
+  "knowledge_area": "drain ventilation",
+  "title": "Troubleshooting Gurgling Drains and Vent Blockages",
+  "description": "When fixture drains gurgle or flow slowly despite clear P-traps, the root cause is often a restricted or blocked vent stack. Plumbing vents balance air pressure within the drainage system, allowing water to flow smoothly while preserving the liquid seal inside traps. A blocked vent creates negative pressure during discharge, pulling trap seal water out and causing distinct gurgling sounds along with potential sewer gas intrusion. Troubleshooting requires inspecting roof vent terminals for bird nests, ice, or leaf debris. Resolving atmospheric vent restrictions restores proper pressure balance and stops siphonage across all connected fixtures.",
+  "hashtags": [
+    "#PlumbingTips",
+    "#DrainageFundamentals",
+    "#PlumbingVent",
+    "#Troubleshooting",
+    "#PlumbingEducation"
+  ],
+  "caption": "Troubleshooting Gurgling Drains and Vent Blockages\n\nWhen fixture drains gurgle or flow slowly despite clear P-traps, the root cause is often a restricted or blocked vent stack. Plumbing vents balance air pressure within the drainage system, allowing water to flow smoothly while preserving the liquid seal inside traps. A blocked vent creates negative pressure during discharge, pulling trap seal water out and causing distinct gurgling sounds along with potential sewer gas intrusion. Troubleshooting requires inspecting roof vent terminals for bird nests, ice, or leaf debris. Resolving atmospheric vent restrictions restores proper pressure balance and stops siphonage across all connected fixtures.\n\n#PlumbingTips #DrainageFundamentals #PlumbingVent #Troubleshooting #PlumbingEducation",
+  "schedule_time": "15:00",
+  "timezone": "Africa/Lagos",
+  "image_file": "daily_packages/2027-01-01/post_05/image.jpg",
+  "reel_enabled": false,
+  "reel_file": "daily_packages/2027-01-01/post_05/reel.mp4",
+  "reel_audio_file": null,
+  "publication_status": "pending",
+  "instagram_media_id": null,
+  "published_at": null
+}
